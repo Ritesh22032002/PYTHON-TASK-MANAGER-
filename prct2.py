@@ -1,0 +1,13 @@
+s={1,2,3,4,4,5,5,6,7,8,8}
+print(s)
+s.add(10)
+print(s)
+s.pop()
+print(s)
+l=[11,12,13]
+s.update([10,20,30])
+print(s)
+s.remove(10)
+print(s)
+s.discard(30)
+print(s)

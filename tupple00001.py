@@ -1,0 +1,13 @@
+tup=(1,2,3,4,5,7,8,9)
+ls=list(tup)
+print(list)
+ls.append(2)
+print(ls)
+ls.remove(9)
+print(ls)
+ls.insert(7,101)
+print(ls)
+print(ls[2])
+tup=tuple(ls)
+print(tup)
+
